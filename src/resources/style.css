@@ -1,0 +1,129 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+    background: url("background.jpg") no-repeat center center fixed;
+    background-size: cover;
+    color: white;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 20, 60, 0.7);
+    z-index: -1;
+}
+
+.container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.screen {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+}
+
+.screen.active {
+    display: flex;
+}
+
+.fade {
+    animation: fade 0.5s ease;
+}
+
+@keyframes fade {
+    from { opacity: 0; transform: translateY(20px);}
+    to { opacity: 1; transform: translateY(0);}
+}
+
+.title {
+    font-size: 42px;
+    letter-spacing: 4px;
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+button {
+    margin: 10px;
+    padding: 14px 30px;
+    border-radius: 30px;
+    border: none;
+    background: rgba(255,255,255,0.08);
+    color: white;
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+}
+
+textarea {
+    width: 300px;
+    height: 100px;
+    border-radius: 15px;
+    padding: 10px;
+    background: rgba(255,255,255,0.1);
+    border: none;
+    color: white;
+}
+
+.card {
+    margin: 10px;
+    padding: 15px;
+    width: 220px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.1);
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* HELP STYLE */
+.help-box {
+    width: 350px;
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    text-align: left;
+}
+
+.help-box h3 {
+    color: #00c6ff;
+}
+
+.example {
+    background: rgba(0,0,0,0.3);
+    padding: 8px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0,0,0,0.8);
+}
+
+.hidden {
+    display: none;
+}
+
+.modal-content {
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.1);
+}

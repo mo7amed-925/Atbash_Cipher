@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Atbash Cipher</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div id="home" class="screen active fade">
+        <h1 class="title">ATBASH CIPHER</h1>
+
+        <button onclick="show('encrypt')">Encrypt</button>
+        <button onclick="show('decrypt')">Decrypt</button>
+        <button onclick="show('help')">Help</button>
+        <button onclick="show('credentials')">Credentials</button>
+    </div>
+
+    <div id="encrypt" class="screen fade">
+        <h2>Encrypt</h2>
+        <textarea id="encInput"></textarea>
+        <button onclick="encrypt()">Encrypt</button>
+        <p id="encOutput"></p>
+        <button onclick="show('home')">Back</button>
+    </div>
+
+    <div id="decrypt" class="screen fade">
+        <h2>Decrypt</h2>
+        <textarea id="decInput"></textarea>
+        <button onclick="decrypt()">Decrypt</button>
+        <p id="decOutput"></p>
+        <button onclick="show('home')">Back</button>
+    </div>
+
+    <div id="help" class="screen fade">
+        <h2>ATBASH CIPHER</h2>
+
+        <div class="help-box">
+
+            <h3>What is Atbash Cipher?</h3>
+            <p>
+                Atbash is a classical substitution cipher that replaces each letter
+                with its opposite in the alphabet.
+            </p>
+
+            <h3>How it Works</h3>
+            <p>The alphabet is reversed:</p>
+
+            <p class="example">
+                A ↔ Z<br>
+                B ↔ Y<br>
+                C ↔ X
+            </p>
+
+            <h3>Example</h3>
+            <p class="example">
+                HELLO → SVOOL
+            </p>
+
+            <h3>Important Notes</h3>
+            <ul>
+                <li>The same process is used for encryption and decryption.</li>
+                <li>Only letters are transformed.</li>
+                <li>Numbers and symbols remain unchanged.</li>
+            </ul>
+
+        </div>
+
+        <button onclick="show('home')">Back</button>
+    </div>
+
+    <div id="credentials" class="screen fade">
+        <h2>Credentials</h2>
+
+        <div class="card" onclick="openModal('ali')">Mohamed Ali</div>
+        <div class="card" onclick="openModal('youssef')">Youssef Tarek</div>
+
+        <button onclick="show('home')">Back</button>
+    </div>
+
+</div>
+
+<div id="modal" class="modal hidden">
+    <div class="modal-content scale">
+        <h3>Select Profile</h3>
+        <button id="linkedinBtn">LinkedIn</button>
+        <button id="githubBtn">GitHub</button>
+        <button onclick="closeModal()">Close</button>
+    </div>
+</div>
+
+<script src="bridge.js"></script>
+</body>
+</html>
