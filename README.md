@@ -97,14 +97,6 @@ resources/
  ├── style.css
  ├── bridge.js
  ├── background.jpg
-```
-
----
-
-## 👨‍💻 Developers
-
-* Mohamed Ali
-* Youssef Tarek
 
 ---
 
